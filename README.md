@@ -1,4 +1,7 @@
-## Hi there 👋
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY21lazd3d3p0dXNzdHZ1NG51ajk1bnIyMmkxamhvNGZ3NzY4cGF3NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7OM8aqLAr2xQ4/giphy.gif" alt="Demo GIF" width="500" />
+## Welcome To My GitHub
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY21lazd3d3p0dXNzdHZ1NG51ajk1bnIyMmkxamhvNGZ3NzY4cGF3NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7OM8aqLAr2xQ4/giphy.gif" alt="Demo GIF" width="500" />
+
 
 <!--
 **G-ENC/G-ENC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
