@@ -1,9 +1,11 @@
 
+<p align="center">
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY21lazd3d3p0dXNzdHZ1NG51ajk1bnIyMmkxamhvNGZ3NzY4cGF3NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7OM8aqLAr2xQ4/giphy.gif" height="150">
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcngyZnF4Zng2Y3V2NWEyb2h0amF2MHJ1Z2g0cHB5Mm16dXdkeXU3bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/shy030IeNMQmc/giphy.gif" height="150">
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY21lazd3d3p0dXNzdHZ1NG51ajk1bnIyMmkxamhvNGZ3NzY4cGF3NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7OM8aqLAr2xQ4/giphy.gif" height="150">
+</p>
 
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY21lazd3d3p0dXNzdHZ1NG51ajk1bnIyMmkxamhvNGZ3NzY4cGF3NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7OM8aqLAr2xQ4/giphy.gif" alt="Demo GIF" width="250" /><img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcngyZnF4Zng2Y3V2NWEyb2h0amF2MHJ1Z2g0cHB5Mm16dXdkeXU3bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/shy030IeNMQmc/giphy.gif" alt="Demo GIF" width="250" /> 
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY21lazd3d3p0dXNzdHZ1NG51ajk1bnIyMmkxamhvNGZ3NzY4cGF3NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7OM8aqLAr2xQ4/giphy.gif" alt="Demo GIF" width="250" />
-
-
+<a href='https://blinkies.cafe' target='_blank'><img src='https://blinkies.cafe/b/display/blinkiesCafe-badge.gif' alt='blinkies.cafe | make your own blinkies!'></a>
 <!--
 **G-ENC/G-ENC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
